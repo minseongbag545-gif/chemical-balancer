@@ -19,8 +19,9 @@ import lab_experiment as exp
 import lab_batch as batch
 import lab_units as units
 import repair_settings as settings
+import localization as locales
 
-app = FastAPI(title='Chemical Balancer', version='10.0')
+app = FastAPI(title='Chemical Balancer', version='10.1')
 ROOT = Path(__file__).resolve().parent
 app.mount('/static', StaticFiles(directory=ROOT/'static'), name='static')
 _lock = RLock()
@@ -85,13 +86,18 @@ def public_url():
 
 @app.get('/')
 def home():
-    html = (ROOT/'static'/'index.html').read_text(encoding='utf-8')
-    tags = ''
-    if public_url(): tags += '<link rel="canonical" href="'+escape(public_url()+'/',quote=True)+'">'
-    verification = os.getenv('GOOGLE_SITE_VERIFICATION','')
-    if verification: tags += '<meta name="google-site-verification" content="'+escape(verification,quote=True)+'">'
-    if os.getenv('DISABLE_OLLAMA') == '1': html=html.replace('Local AI','Public data lookup')
-    return HTMLResponse(html.replace('</head>',tags+'</head>'))
+    return language_page('ko')
+
+def language_page(lang):
+    return HTMLResponse(locales.render_page(lang,public_url(),os.getenv('GOOGLE_SITE_VERIFICATION',''),os.getenv('DISABLE_OLLAMA')=='1'))
+
+# Register only the known locale paths; never intercept API or static routes.
+for _lang in locales.LANGS:
+    if _lang=='ko': continue
+    def _endpoint(lang):
+        def page(): return language_page(lang)
+        return page
+    app.add_api_route(locales.LANGS[_lang][1],_endpoint(_lang),methods=['GET'],include_in_schema=False)
 
 @app.get('/robots.txt',response_class=PlainTextResponse,include_in_schema=False)
 def robots():
@@ -100,7 +106,7 @@ def robots():
 @app.get('/sitemap.xml',include_in_schema=False)
 def sitemap():
     if not public_url(): raise HTTPException(503,'Public URL is not configured')
-    return Response('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>'+escape(public_url()+'/')+'</loc></url></urlset>',media_type='application/xml')
+    return Response(locales.sitemap_xml(public_url()),media_type='application/xml')
 
 @app.get('/healthz',include_in_schema=False)
 def healthz(): return {'status':'ok'}

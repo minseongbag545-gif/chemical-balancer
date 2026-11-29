@@ -1,0 +1,108 @@
+ko	en	ja	zh	de	fr	es
+무료 화학반응식 계수 계산기 · 실험량 환산	Free Chemical Equation Balancer & Lab Calculator	無料化学反応式の係数調整・実験量計算	免费化学方程式配平与实验用量计算器	Kostenloser Reaktionsgleichungs- und Laborrechner	Équilibreur d’équations chimiques et calculateur de laboratoire gratuit	Balanceador de ecuaciones químicas y calculadora de laboratorio gratis
+무료 화학반응식 계수 맞추기, 이온 전하 검산, 몰질량과 실험량 환산, 한계 반응물과 이론 수득률 계산기입니다.	Balance chemical equations, verify ionic charges, convert molar quantities, and calculate limiting reactants and theoretical yields for free.	化学反応式の係数調整、イオン電荷の検算、モル質量と実験量の換算、限界反応物と理論収量を無料で計算します。	免费配平化学方程式、检验离子电荷、换算摩尔质量及实验用量，并计算限量反应物和理论产量。	Reaktionsgleichungen ausgleichen, Ionenladungen prüfen, Stoffmengen umrechnen sowie limitierende Reaktanten und theoretische Ausbeuten kostenlos berechnen.	Équilibrez les équations, vérifiez les charges ioniques, convertissez les quantités et calculez les réactifs limitants et les rendements théoriques gratuitement.	Balancea ecuaciones, verifica cargas iónicas, convierte cantidades y calcula reactivos limitantes y rendimientos teóricos gratis.
+화학반응식의 계수를 맞추고 원소 수와 전하를 검산하며, 시약 투입량과 생성물의 이론량을 계산할 수 있는 무료 학습용 도구입니다.	A free educational tool for balancing chemical equations, checking atom and charge conservation, and calculating reagent quantities and theoretical product amounts.	化学反応式を調整し、原子数と電荷の保存を確認し、試薬量と生成物の理論量を計算する無料学習ツールです。	免费学习工具：配平化学方程式，检查原子和电荷守恒，计算试剂用量及产物理论量。	Kostenloses Lernwerkzeug zum Ausgleichen chemischer Gleichungen, Prüfen der Atom- und Ladungserhaltung und Berechnen von Reagenzienmengen und theoretischen Produktmengen.	Outil pédagogique gratuit pour équilibrer les équations, vérifier la conservation des atomes et des charges et calculer les quantités de réactifs et de produits.	Herramienta educativa gratuita para balancear ecuaciones, comprobar la conservación de átomos y cargas y calcular cantidades de reactivos y productos.
+일반 계수 맞추기	Balance equation	係数調整	方程式配平	Gleichung ausgleichen	Équilibrer l’équation	Balancear ecuación
+실험량 계산	Lab calculator	実験量計算	实验用量计算	Laborrechner	Calculateur de laboratoire	Calculadora de laboratorio
+화학반응식	Chemical equation	化学反応式	化学方程式	Reaktionsgleichung	Équation chimique	Ecuación química
+최대 수정 개수	Maximum edits	最大修正数	最大修改次数	Maximale Änderungen	Modifications maximales	Máximo de cambios
+전자 보완 허용	Allow electron addition	電子の追加を許可	允许添加电子	Elektronenergänzung zulassen	Autoriser l’ajout d’électrons	Permitir añadir electrones
+온도 (°C)	Temperature (°C)	温度 (°C)	温度 (°C)	Temperatur (°C)	Température (°C)	Temperatura (°C)
+압력 (atm)	Pressure (atm)	圧力 (atm)	压力 (atm)	Druck (atm)	Pression (atm)	Presión (atm)
+실시간 물성 조회	Live property lookup	物性データのオンライン検索	实时物性查询	Online-Stoffdatenabfrage	Recherche de propriétés en ligne	Consulta de propiedades en línea
+계수 계산 · 검산	Balance & verify	計算・検算	配平与验证	Ausgleichen und prüfen	Équilibrer et vérifier	Balancear y verificar
+원소 수·전하 보존은 실제 반응 가능성이나 안전성을 보장하지 않습니다. 물성 미확인 시 임의 환산하지 않습니다.	Atom and charge conservation does not guarantee feasibility or safety. Missing property data are not invented.	原子数と電荷の保存は反応の実現可能性や安全性を保証しません。未確認の物性値は推定で補いません。	原子和电荷守恒不保证反应可行或安全。缺少物性数据时不进行无依据的换算。	Atom- und Ladungserhaltung garantieren weder Durchführbarkeit noch Sicherheit. Fehlende Stoffdaten werden nicht erfunden.	La conservation des atomes et des charges ne garantit ni la faisabilité ni la sécurité. Les données manquantes ne sont pas inventées.	La conservación de átomos y cargas no garantiza la viabilidad ni la seguridad. No se inventan datos de propiedades.
+API 문서	API documentation	API ドキュメント	API 文档	API-Dokumentation	Documentation API	Documentación API
+반응식 수정 동의	Approve equation changes	反応式の修正に同意	确认方程式修改	Änderungen bestätigen	Approuver les modifications	Aprobar cambios
+이 수정안은 수학적 보존식의 후보입니다. 실제 반응 경로를 보장하지 않습니다.	This proposal satisfies mathematical conservation only; it does not guarantee a real reaction pathway.	この修正案は数学的保存則に基づく候補であり、実際の反応経路を保証しません。	此修改方案仅是满足数学守恒的候选式，不保证实际反应路径。	Dieser Vorschlag erfüllt nur mathematische Erhaltungssätze und garantiert keinen realen Reaktionsweg.	Cette proposition respecte uniquement les lois de conservation mathématiques et ne garantit pas un mécanisme réel.	Esta propuesta solo satisface las leyes de conservación matemática; no garantiza una ruta de reacción real.
+비동의 · 이유 보기	Reject & see reason	拒否・理由を見る	拒绝并查看原因	Ablehnen und Grund anzeigen	Refuser et voir la raison	Rechazar y ver motivo
+동의하고 적용	Approve & apply	同意して適用	同意并应用	Bestätigen und anwenden	Approuver et appliquer	Aprobar y aplicar
+입력 조건을 검증해 주세요.	Verify the input conditions.	入力条件を検証してください。	请验证输入条件。	Bitte Eingaben prüfen.	Vérifiez les paramètres saisis.	Verifica los datos introducidos.
+반응식 검증	Verify equation	反応式の検証	验证方程式	Gleichung prüfen	Vérifier l’équation	Verificar ecuación
+균형 반응식	Balanced equation	係数調整済み反応式	已配平的方程式	Ausgeglichene Gleichung	Équation équilibrée	Ecuación balanceada
+완전한 양의 계수 해 없음	No solution with all positive coefficients	すべて正の係数となる解なし	没有全正系数解	Keine Lösung mit ausschließlich positiven Koeffizienten	Aucune solution à coefficients tous positifs	Sin solución con todos los coeficientes positivos
+부분해: 	Partial solution: 	部分解: 	部分解：	Teillösung: 	Solution partielle : 	Solución parcial: 
+전체 계수: 	All coefficients: 	全係数: 	全部系数：	Alle Koeffizienten: 	Tous les coefficients : 	Todos los coeficientes: 
+원소·동위원소·전하 검산	Atom, isotope & charge verification	原子・同位体・電荷の検算	原子、同位素和电荷检验	Atom-, Isotopen- und Ladungsprüfung	Vérification des atomes, isotopes et charges	Verificación de átomos, isótopos y cargas
+탐색 제한: 전역 최소 수정 여부를 보장하지 않습니다.	Search limited: globally minimal changes are not guaranteed.	探索制限: 修正数が最小とは限りません。	搜索受限：不保证全局最少修改。	Suche begrenzt: global minimale Änderungen sind nicht garantiert.	Recherche limitée : le minimum global des modifications n’est pas garanti.	Búsqueda limitada: no se garantiza el mínimo global de cambios.
+반응물 조건	Reactant conditions	反応物の条件	反应物条件	Reaktantenbedingungen	Conditions des réactifs	Condiciones de los reactivos
+질량 %	Mass %	質量 %	质量百分比	Massen-%	% massique	% en masa
+질량%	mass %	質量%	质量百分比	Massen-%	% massique	% en masa
+수용액	Aqueous solution	水溶液	水溶液	Wässrige Lösung	Solution aqueuse	Solución acuosa
+예: C6H8O6=54670067	e.g. C6H8O6=54670067	例: C6H8O6=54670067	例如 C6H8O6=54670067	z. B. C6H8O6=54670067	p. ex. C6H8O6=54670067	p. ej. C6H8O6=54670067
+PubChem CID 직접 지정 (선택, 쉼표 구분)	Specify PubChem CID (optional, comma-separated)	PubChem CID を指定（任意、カンマ区切り）	指定 PubChem CID（可选，逗号分隔）	PubChem CID angeben (optional, kommagetrennt)	Indiquer les CID PubChem (facultatif, séparés par des virgules)	Indicar CID de PubChem (opcional, separados por comas)
+실시간 물성 조회 · 실험량 계산	Look up properties & calculate quantities	物性検索・実験量計算	查询物性并计算用量	Stoffdaten abrufen und Mengen berechnen	Rechercher les propriétés et calculer les quantités	Consultar propiedades y calcular cantidades
+농도는 제품 라벨의 질량백분율을 입력하세요. 용액 밀도는 자동 조회합니다.	Enter the mass percentage from the product label. Solution density is looked up automatically.	製品ラベルの質量百分率を入力してください。溶液密度は自動検索します。	请输入产品标签上的质量百分比。溶液密度将自动查询。	Massenprozent laut Produktetikett eingeben. Die Lösungsdichte wird automatisch gesucht.	Saisissez le pourcentage massique figurant sur l’étiquette. La densité de la solution est recherchée automatiquement.	Introduce el porcentaje en masa de la etiqueta. La densidad de la solución se consulta automáticamente.
+반응식을 검증하는 중…	Verifying equation…	反応式を検証中…	正在验证方程式…	Gleichung wird geprüft…	Vérification de l’équation…	Verificando ecuación…
+최대 수정 개수를 입력하세요.	Enter the maximum number of edits.	最大修正数を入力してください。	请输入最大修改次数。	Maximale Anzahl der Änderungen eingeben.	Saisissez le nombre maximal de modifications.	Introduce el número máximo de cambios.
+양의 계수 해를 찾지 못했습니다.	No positive-coefficient solution was found.	正の係数解が見つかりませんでした。	未找到全正系数解。	Keine Lösung mit positiven Koeffizienten gefunden.	Aucune solution à coefficients positifs trouvée.	No se encontró una solución con coeficientes positivos.
+원문: 	Original: 	原式: 	原式：	Original: 	Original : 	Original: 
+수정안: 	Proposal: 	修正案: 	修改方案：	Vorschlag: 	Proposition : 	Propuesta: 
+수정안 동의 대기	Awaiting approval	修正案への同意待ち	等待确认修改	Warte auf Bestätigung	En attente d’approbation	Esperando aprobación
+검산 완료	Verification complete	検算完了	验证完成	Prüfung abgeschlossen	Vérification terminée	Verificación completada
+승인된 수정식 적용 완료	Approved changes applied	承認済み修正を適用しました	已应用批准的修改	Bestätigte Änderungen angewendet	Modifications approuvées appliquées	Cambios aprobados aplicados
+물성 자료 조회 및 계산 중… (네트워크·로컬 AI 상태에 따라 지연 가능)	Looking up properties and calculating… (network delays possible)	物性データの検索・計算中…（通信状況により遅延する場合があります）	正在查询物性并计算…（网络可能导致延迟）	Stoffdatenabfrage und Berechnung… (Netzwerkverzögerung möglich)	Recherche des propriétés et calcul… (délai réseau possible)	Consultando propiedades y calculando… (puede haber demoras de red)
+의 질량%를 0 초과 100 이하로 입력하세요.	: enter a mass percentage greater than 0 and at most 100.	の質量%は0より大きく100以下で入力してください。	：请输入大于0且不超过100的质量百分比。	: Massenprozent größer als 0 und höchstens 100 eingeben.	 : saisissez un pourcentage massique supérieur à 0 et inférieur ou égal à 100.	: introduce un porcentaje en masa mayor que 0 y hasta 100.
+CID 형식: 화학식=정수	CID format: formula=integer	CID形式: 化学式=整数	CID 格式：化学式=整数	CID-Format: Formel=Ganzzahl	Format CID : formule=entier	Formato CID: fórmula=entero
+환산 완료	Conversion complete	換算完了	换算完成	Umrechnung abgeschlossen	Conversion terminée	Conversión completada
+이론량 및 물성	Theoretical quantities & properties	理論量と物性	理论用量与物性	Theoretische Mengen und Stoffdaten	Quantités théoriques et propriétés	Cantidades teóricas y propiedades
+상대비 기준값 (이론량 불변) 	Relative reference (theoretical amounts unchanged) 	相対比の基準値（理論量は不変） 	相对比基准值（理论量不变） 	Bezugswert (theoretische Mengen unverändert) 	Valeur de référence (quantités théoriques inchangées) 	Valor de referencia (cantidades teóricas sin cambios) 
+상대비	Relative ratio	相対比	相对比	Relatives Verhältnis	Rapport relatif	Proporción relativa
+기준: 	Reference: 	基準: 	基准：	Bezug: 	Référence : 	Referencia: 
+실제량	Actual amount	実測量	实际用量	Tatsächliche Menge	Quantité réelle	Cantidad real
+단위	Unit	単位	单位	Einheit	Unité	Unidad
+실제 투입량 · 한계 반응물 · 수득률	Actual inputs · limiting reactants · yield	実際の投入量・限界反応物・収率	实际投料量、限量反应物和产率	Einsatzmengen · limitierende Reaktanten · Ausbeute	Quantités réelles · réactifs limitants · rendement	Cantidades reales · reactivos limitantes · rendimiento
+실제 시약량을 입력하고 생성물 실측량은 필요한 경우에만 입력하세요.	Enter the actual reagent amounts; measured product amounts are optional.	実際の試薬量を入力し、生成物の実測量は必要な場合のみ入力してください。	请输入实际试剂用量，产物实测量为选填项。	Tatsächliche Reagenzienmengen eingeben; gemessene Produktmengen sind optional.	Saisissez les quantités réelles de réactifs ; les quantités mesurées des produits sont facultatives.	Introduce las cantidades reales de reactivos; las cantidades medidas de productos son opcionales.
+반응물	Reactant	反応物	反应物	Reaktant	Réactif	Reactivo
+생성물	Product	生成物	产物	Produkt	Produit	Producto
+생성물 실측량 (선택)	Measured products (optional)	生成物実測量（任意）	产物实测量（选填）	Gemessene Produkte (optional)	Produits mesurés (facultatif)	Productos medidos (opcional)
+실제 투입량 계산	Calculate actual batch	実際の投入量で計算	计算实际投料	Einsatzmengen berechnen	Calculer le lot réel	Calcular lote real
+계산 중…	Calculating…	計算中…	计算中…	Berechnung…	Calcul en cours…	Calculando…
+한계 반응물: 	Limiting reactants: 	限界反応物: 	限量反应物：	Limitierende Reaktanten: 	Réactifs limitants : 	Reactivos limitantes: 
+최대 반응 진행량: 	Maximum reaction extent: 	最大反応進行度: 	最大反应进度：	Maximaler Reaktionsfortschritt: 	Avancement maximal : 	Avance máximo: 
+투입	Input	投入	投料	Einsatz	Introduit	Entrada
+소비	Consumed	消費	消耗	Verbraucht	Consommé	Consumido
+잔량	Remaining	残量	剩余	Rest	Restant	Restante
+이론량	Theoretical	理論量	理论量	Theoretisch	Théorique	Teórico
+실측	Measured	実測	实测	Gemessen	Mesuré	Medido
+수득률	Yield	収率	产率	Ausbeute	Rendement	Rendimiento
+전하	Charge	電荷	电荷	Ladung	Charge	Carga
+상태	State	状態	状态	Zustand	État	Estado
+밀도	Density	密度	密度	Dichte	Masse volumique	Densidad
+녹는점/어는점	Melting/freezing point	融点/凝固点	熔点/凝固点	Schmelz-/Gefrierpunkt	Point de fusion/congélation	Punto de fusión/congelación
+끓는점	Boiling point	沸点	沸点	Siedepunkt	Point d’ébullition	Punto de ebullición
+물질: 	Substance: 	物質: 	物质：	Stoff: 	Substance : 	Sustancia: 
+고체	Solid	固体	固体	Feststoff	Solide	Sólido
+액체	Liquid	液体	液体	Flüssigkeit	Liquide	Líquido
+기체	Gas	気体	气体	Gas	Gaz	Gas
+미확인	Unknown	未確認	未确认	Unbekannt	Inconnu	Desconocido
+확인 불가	Unavailable	確認不可	无法确认	Nicht verfügbar	Indisponible	No disponible
+해당 없음	Not applicable	該当なし	不适用	Nicht zutreffend	Sans objet	No aplicable
+분해	Decomposes	分解	分解	Zersetzung	Décomposition	Descomposición
+이온	Ion	イオン	离子	Ion	Ion	Ion
+전자	Electron	電子	电子	Elektron	Électron	Electrón
+환산 정보 부족	Insufficient conversion data	換算情報不足	换算数据不足	Unzureichende Umrechnungsdaten	Données de conversion insuffisantes	Datos de conversión insuficientes
+이온 상당 질량, 독립 시약량 아님	Ion-equivalent mass, not a standalone reagent amount	イオン相当質量、独立試薬量ではない	离子等效质量，非独立试剂用量	Ionenäquivalentmasse, keine eigenständige Reagenzienmenge	Masse équivalente ionique, pas une quantité de réactif isolé	Masa equivalente iónica, no cantidad de reactivo independiente
+전자 수량; 독립 시약 아님	Electron amount; not a standalone reagent	電子量、独立試薬ではない	电子量，非独立试剂	Elektronenmenge; kein eigenständiges Reagenz	Quantité d’électrons ; pas un réactif isolé	Cantidad de electrones; no es un reactivo independiente
+미산출	Not calculated	未計算	未计算	Nicht berechnet	Non calculé	No calculado
+원래 식의 원자 수 및 전하 보존을 검증했습니다.	Atom and charge conservation verified for the original equation.	原式の原子数と電荷の保存を検証しました。	已验证原方程式的原子数及电荷守恒。	Atom- und Ladungserhaltung der Originalgleichung bestätigt.	Conservation des atomes et des charges vérifiée pour l’équation originale.	Se verificó la conservación de átomos y cargas en la ecuación original.
+이상기체 근사. 실제 압력·비이상성·수증기 여부를 고려해야 합니다.	Ideal gas approximation. Consider actual pressure, non-ideality and water vapor.	理想気体近似。実際の圧力、非理想性、水蒸気を考慮してください。	理想气体近似。需考虑实际压力、非理想性和水蒸气。	Idealgasnäherung. Tatsächlichen Druck, Nichtidealität und Wasserdampf beachten.	Approximation du gaz parfait. Tenir compte de la pression, de la non-idéalité et de la vapeur d’eau.	Aproximación de gas ideal. Considera la presión real, la no idealidad y el vapor de agua.
+사용자 지정 숫자비: g와 mL의 숫자를 동일 취급하고 kg/L는 ×1000으로 비교했습니다.	Custom numerical ratio: g and mL are treated as numbers; kg/L are multiplied by 1000.	独自の数値比: g と mL の数値を同等に扱い、kg/L は1000倍して比較します。	自定义数值比：将 g 和 mL 的数值等同处理，kg/L 乘以1000比较。	Benutzerdefiniertes Zahlenverhältnis: g und mL werden numerisch gleich behandelt; kg/L mit 1000 multipliziert.	Rapport numérique personnalisé : g et mL sont traités comme des nombres ; kg/L sont multipliés par 1000.	Proporción numérica personalizada: g y mL se tratan como números; kg/L se multiplican por 1000.
+물리적 질량비·몰비 또는 실제 실험 처방이 아닙니다.	Not a physical mass ratio, molar ratio or experimental recipe.	物理的な質量比・モル比や実験手順ではありません。	不是物理质量比、摩尔比或实验配方。	Kein physikalisches Massen- oder Stoffmengenverhältnis und keine Versuchsanleitung.	Ce n’est ni un rapport massique ou molaire ni un protocole expérimental.	No es una proporción física de masas o moles ni una receta experimental.
+온도별 물성값이 확인되지 않으면 해당 항의 비는 ?로 표시됩니다.	If properties at the selected temperature are unavailable, the ratio is shown as ?.	指定温度の物性値が未確認の場合、比を ? と表示します。	若指定温度下的物性不可用，相对比显示为 ?。	Fehlen Stoffdaten bei der gewählten Temperatur, wird ? angezeigt.	Si les propriétés à la température choisie sont indisponibles, le rapport affiche ?.	Si faltan propiedades a la temperatura seleccionada, la proporción muestra ?.
+일부 물질의 물성 또는 수용액 농도가 불명확해 전체 비율은 완성되지 않았습니다.	The ratio is incomplete because some properties or solution concentrations are unknown.	一部の物性または水溶液濃度が不明のため、比は未完成です。	部分物性或溶液浓度未知，完整比例尚未计算。	Das Verhältnis ist unvollständig, da Stoffdaten oder Lösungskonzentrationen fehlen.	Le rapport est incomplet car certaines propriétés ou concentrations sont inconnues.	La proporción está incompleta por falta de propiedades o concentraciones.
+언어	Language	言語	语言	Sprache	Langue	Idioma
+한국어 원문 포함 (일부 전문 자료는 번역되지 않음)	Some technical details remain in the original Korean.	一部の専門情報は韓国語原文のままです。	部分专业信息保留韩语原文。	Einige technische Details bleiben im koreanischen Original.	Certains détails techniques restent en coréen original.	Algunos detalles técnicos se conservan en coreano original.
+수정이 필요합니다. 승인 전에는 실험량을 계산하지 않습니다.	Changes are required. Lab quantities are not calculated before approval.	修正が必要です。承認前は実験量を計算しません。	需要修改。批准前不计算实验用量。	Änderungen sind erforderlich. Vor Bestätigung werden keine Labormengen berechnet.	Des modifications sont nécessaires. Aucun calcul de quantité avant approbation.	Se requieren cambios. No se calculan cantidades antes de la aprobación.
+수정이 거절되었습니다. 원래 입력을 유지합니다.	Changes rejected. The original input is preserved.	修正を拒否しました。元の入力を維持します。	已拒绝修改。保留原始输入。	Änderungen abgelehnt. Die ursprüngliche Eingabe bleibt erhalten.	Modifications refusées. La saisie originale est conservée.	Cambios rechazados. Se conserva la entrada original.
+반대편으로 이동	Move to opposite side	反対側へ移動	移至另一侧	Auf die Gegenseite verschieben	Déplacer de l’autre côté	Mover al lado opuesto
+반응물에 추가	Add to reactants	反応物側に追加	添加至反应物	Zu Reaktanten hinzufügen	Ajouter aux réactifs	Añadir a los reactivos
+생성물에 추가	Add to products	生成物側に追加	添加至产物	Zu Produkten hinzufügen	Ajouter aux produits	Añadir a los productos
+오류: 입력 또는 서버 응답을 확인하세요.	Error: check the input or server response.	エラー: 入力またはサーバー応答を確認してください。	错误：请检查输入或服务器响应。	Fehler: Eingabe oder Serverantwort prüfen.	Erreur : vérifiez la saisie ou la réponse du serveur.	Error: comprueba la entrada o la respuesta del servidor.
+오프라인 기본 자료 / 미확인	Offline reference / unverified	オフライン参考資料 / 未確認	离线参考资料 / 未确认	Offline-Referenz / nicht verifiziert	Référence hors ligne / non vérifiée	Referencia sin conexión / sin verificar
+용질	Solute	溶質	溶质	Gelöster Stoff	Soluté	Soluto
+물(용매)	Water (solvent)	水（溶媒）	水（溶剂）	Wasser (Lösungsmittel)	Eau (solvant)	Agua (disolvente)
+전체 질량	Total mass	全質量	总质量	Gesamtmasse	Masse totale	Masa total
+전체 부피	Total volume	全体積	总体积	Gesamtvolumen	Volume total	Volumen total
+이온 항목은 계산 편의를 위해 상당 질량(g)으로 숫자비를 표시합니다. 이온은 독립된 시약이 아니므로 이 숫자비로 직접 혼합해서는 안 됩니다.	Ion ratios use equivalent mass (g) for convenience. Ions are not independent reagents; do not use these ratios as mixing instructions.	イオンは便宜上相当質量(g)で比を表示します。独立した試薬ではないため、混合比として使わないでください。	离子以等效质量(g)表示数值比。离子并非独立试剂，不可将此比例用于直接混合。	Ionenverhältnisse verwenden Äquivalentmassen (g). Ionen sind keine eigenständigen Reagenzien; diese Werte nicht als Mischanleitung verwenden.	Les rapports ioniques utilisent la masse équivalente (g). Les ions ne sont pas des réactifs indépendants ; ne pas utiliser ces rapports pour mélanger.	Las proporciones iónicas usan masa equivalente (g). Los iones no son reactivos independientes; no uses estas proporciones para mezclar.
+전자 e^-는 전하 보존에 사용하지만 투입 가능한 시약의 질량/부피로 환산하지 않아 상대비에서 ?로 표시합니다.	Electrons e^- are used for charge conservation, not as measurable reagent mass/volume; their ratio is ?.	電子 e^- は電荷保存に使いますが、試薬の質量・体積に換算できないため比は ? です。	电子 e^- 用于电荷守恒，不换算为试剂质量或体积，相对比为 ?。	Elektronen e^- dienen der Ladungserhaltung, nicht als messbare Reagenzienmasse oder -volumen; Verhältnis ?.	Les électrons e^- servent à la conservation des charges, pas à une masse ou un volume de réactif mesurable ; rapport ?.	Los electrones e^- conservan la carga, no son una masa o volumen de reactivo medible; proporción ?.
