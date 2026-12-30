@@ -106,3 +106,20 @@ CID 형식: 화학식=정수	CID format: formula=integer	CID形式: 化学式=�
 전체 부피	Total volume	全体積	总体积	Gesamtvolumen	Volume total	Volumen total
 이온 항목은 계산 편의를 위해 상당 질량(g)으로 숫자비를 표시합니다. 이온은 독립된 시약이 아니므로 이 숫자비로 직접 혼합해서는 안 됩니다.	Ion ratios use equivalent mass (g) for convenience. Ions are not independent reagents; do not use these ratios as mixing instructions.	イオンは便宜上相当質量(g)で比を表示します。独立した試薬ではないため、混合比として使わないでください。	离子以等效质量(g)表示数值比。离子并非独立试剂，不可将此比例用于直接混合。	Ionenverhältnisse verwenden Äquivalentmassen (g). Ionen sind keine eigenständigen Reagenzien; diese Werte nicht als Mischanleitung verwenden.	Les rapports ioniques utilisent la masse équivalente (g). Les ions ne sont pas des réactifs indépendants ; ne pas utiliser ces rapports pour mélanger.	Las proporciones iónicas usan masa equivalente (g). Los iones no son reactivos independientes; no uses estas proporciones para mezclar.
 전자 e^-는 전하 보존에 사용하지만 투입 가능한 시약의 질량/부피로 환산하지 않아 상대비에서 ?로 표시합니다.	Electrons e^- are used for charge conservation, not as measurable reagent mass/volume; their ratio is ?.	電子 e^- は電荷保存に使いますが、試薬の質量・体積に換算できないため比は ? です。	电子 e^- 用于电荷守恒，不换算为试剂质量或体积，相对比为 ?。	Elektronen e^- dienen der Ladungserhaltung, nicht als messbare Reagenzienmasse oder -volumen; Verhältnis ?.	Les électrons e^- servent à la conservation des charges, pas à une masse ou un volume de réactif mesurable ; rapport ?.	Los electrones e^- conservan la carga, no son una masa o volumen de reactivo medible; proporción ?.
+AI 화학 도우미	AI chemistry tutor	AI化学助手	AI 化学助手	KI-Chemiehilfe	Assistant chimie IA	Asistente de química IA
+질문 또는 반응식	Question or equation	質問または反応式	问题或反应式	Frage oder Gleichung	Question ou équation	Pregunta o ecuación
+중학생	Middle school	中学生	初中	Mittelstufe	Collège	Secundaria
+고등학생	High school	高校生	高中	Oberstufe	Lycée	Bachillerato
+대학생	University	大学生	大学	Universität	Université	Universidad
+전문가	Expert	専門家	专家	Fachniveau	Expert	Experto
+풀이 보기	Explain	解説を見る	查看解析	Erklären	Expliquer	Explicar
+이전 식 포함	Include previous equation	前の式を含める	包含上一反应式	Vorige Gleichung nutzen	Inclure l’équation précédente	Incluir ecuación previa
+검산 통과	Conservation verified	保存則を確認	守恒验证通过	Erhaltung geprüft	Conservation vérifiée	Conservación verificada
+식 확인 후 계산기로 보내기	Confirm and open calculator	確認して計算へ	确认并转到计算器	Bestätigen und öffnen	Confirmer et calculer	Confirmar y calcular
+식 검산 실패	Check equation	式を確認してください	请检查反应式	Gleichung prüfen	Vérifier l’équation	Revisa la ecuación
+AI 미연결 · 완전한 반응식의 계수와 검산만 지원합니다.	AI offline · Enter a full equation to balance and verify.	AI未接続・完全な反応式を入力してください。	AI 未连接，请输入完整反应式。	KI offline · Vollständige Gleichung eingeben.	IA hors ligne · Équation complète requise.	IA desconectada · Introduce una ecuación completa.
+질문과 사진은 Cloudflare에 전송됩니다. 개인정보는 제외하세요.	Text and photos go to Cloudflare. Omit personal data.	質問と写真はCloudflareに送信されます。個人情報は除いてください。	问题和照片会发送给 Cloudflare。请勿包含个人信息。	Text und Fotos gehen an Cloudflare. Keine persönlichen Daten.	Texte et photos envoyés à Cloudflare. Évitez les données personnelles.	Texto y fotos se envían a Cloudflare. Omite datos personales.
+사진 선택	Choose photo	写真を選択	选择照片	Foto wählen	Choisir une photo	Elegir foto
+AI 설명과 생성물은 추정입니다.	AI explanations and products may be wrong.	AIの解説と生成物は推定です。	AI 解释与产物可能有误。	KI-Antworten können falsch sein.	L’IA peut se tromper.	La IA puede equivocarse.
+요청 한도 초과	Request limit reached	利用上限です	请求已达上限	Limit erreicht	Limite atteinte	Límite alcanzado
+응답 실패 · 연결 또는 사진을 확인하세요.	Check connection or photo.	接続または写真を確認してください。	请检查连接或照片。	Verbindung oder Foto prüfen.	Vérifiez la connexion ou la photo.	Comprueba la conexión o la foto.

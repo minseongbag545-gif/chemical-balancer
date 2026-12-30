@@ -21,7 +21,7 @@ import lab_units as units
 import repair_settings as settings
 import localization as locales
 
-app = FastAPI(title='Chemical Balancer', version='10.1')
+app = FastAPI(title='Chemical Balancer', version='11.1')
 ROOT = Path(__file__).resolve().parent
 app.mount('/static', StaticFiles(directory=ROOT/'static'), name='static')
 _lock = RLock()
@@ -193,3 +193,13 @@ def calculate_batch(q:Batch):
         n=len(sol.left)
         return {'extent':batch.show_mol(out.extent),'limiting':[rows[i].formula for i in out.limiting_indices], 'reactants':[{'formula':r.formula,'input':batch.show_amount(r,a),'consumed':batch.show_amount(r,b),'remaining':batch.show_amount(r,c)} for r,a,b,c in zip(rows[:n],out.inputs,out.consumed,out.remaining)],'products':[{'formula':r.formula,'theory':batch.show_amount(r,a),'theory_mol':batch.show_mol(a),'measured':batch.show_amount(r,b),'yield_percent':None if y is None else units.format_number(units.fraction_decimal(y))} for r,a,b,y in zip(rows[n:],out.products,out.measured,out.yields)]}
     except ValueError as exc: raise fail(exc) from exc
+
+import tutor
+
+@app.get('/api/tutor')
+def tutor_mode():
+    return {'mode':tutor.provider()}
+
+@app.post('/api/tutor')
+def tutor_answer(q:tutor.Question):
+    return tutor.ask(q)
