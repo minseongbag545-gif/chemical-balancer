@@ -55,14 +55,50 @@ Transcribe photos faithfully. If asked for products, state assumptions and uncer
         model='@cf/google/gemma-4-26b-a4b-it'
     body=dict(model=model,response_format={'type':'json_object'},max_tokens=1400,
               messages=[dict(role='system',content=system+(' /no_think' if local else '')),dict(role='user',content=content)])
-    r=httpx.post(url,headers=headers,json=body,timeout=55)
-    if r.status_code==429:
-        raise HTTPException(429,'limit')
-    if r.status_code in (401,403):
-        raise HTTPException(503,'credentials')
-    r.raise_for_status()
-    data=json.loads(r.json()['choices'][0]['message']['content'])
-    return str(data.get('equation','')).strip()[:201],str(data['answer'])[:4000]
+    if not local:
+        url=url.split('/ai/v1')[0]+'/ai/run/'+model
+        body.pop('model')
+        body.pop('response_format')
+    try:
+        r=httpx.post(url,headers=headers,json=body,timeout=55)
+    except httpx.TimeoutException:
+        raise HTTPException(504,'TIMEOUT') from None
+    except httpx.HTTPError:
+        raise HTTPException(502,'NETWORK') from None
+    try:
+        obj=r.json()
+    except ValueError:
+        obj={}
+    if not isinstance(obj,dict):
+        obj={}
+    errors=obj.get('errors') or []
+    if not r.is_success or obj.get('success') is False or errors:
+        err=next((e for e in errors if isinstance(e,dict)),{})
+        code=str(err.get('code',''))
+        tag='CF' if not local else 'LOCAL'
+        detail=f'{tag}-{r.status_code}'
+        if re.fullmatch('[0-9]{1,7}',code):
+            detail+='-'+code
+        raise HTTPException(429 if r.status_code==429 else 502,detail)
+    result=obj.get('result',obj)
+    if not isinstance(result,dict):
+        raise HTTPException(502,'FORMAT')
+    choices=result.get('choices') or []
+    raw=result.get('response',result)
+    if choices:
+        raw=choices[0]['message']['content']
+    if isinstance(raw,str):
+        raw=re.sub(r'<think>.*?</think>', '', raw, flags=re.S).strip()
+        raw=re.sub(r'^```(?:json)?|```$', '', raw, flags=re.I).strip()
+        try:
+            raw=json.loads(raw)
+        except ValueError:
+            if raw and not raw.startswith('{'):
+                return '',raw[:4000]
+            raise HTTPException(502,'FORMAT') from None
+    if not isinstance(raw,dict) or not isinstance(raw.get('answer'),str) or not raw['answer'].strip():
+        raise HTTPException(502,'FORMAT')
+    return str(raw.get('equation') or '').strip()[:201],raw['answer'][:4000]
 
 lock=Lock()
 slots=BoundedSemaphore(2)

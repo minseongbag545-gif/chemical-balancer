@@ -72,7 +72,17 @@
      }else if(r.candidate||provider==='offline')line('p',t('식 검산 실패')+' '+r.candidate);
      if(r.answer){line('p',r.answer);line('small',t('AI 설명과 생성물은 추정입니다.'))}
      $('photo').value='';
-   }catch(e){out.textContent=t(e.message==='limit'?'요청 한도 초과':'응답 실패 · 연결 또는 사진을 확인하세요.')}
+   }catch(e){
+     const id=/^(?:(?:CF|LOCAL)-[0-9-]+|TIMEOUT|NETWORK|FORMAT|provider|limit|image|vision|input)$/.test(e.message)?e.message:'WEB';
+     const ko=id.endsWith('-5035')?'현재 모델은 무료 플랜에서 사용할 수 없습니다.':
+       id.endsWith('-3036')?'Cloudflare 일일 무료 한도를 사용했습니다.':
+       /^CF-(401|403)/.test(id)?'Cloudflare 인증 또는 권한을 확인하세요.':
+       id==='limit'||id.startsWith('CF-429')?'요청 한도 초과':
+       id==='FORMAT'?'AI 응답이 비어 있거나 형식이 올바르지 않습니다.':
+       id==='TIMEOUT'?'AI 응답 시간이 초과되었습니다.':
+       id==='image'||file&&id==='WEB'?'사진 크기와 형식을 확인하세요.':'AI 요청 실패';
+     out.textContent=(locale.lang==='ko'?ko:'AI request failed')+' ['+id+']';
+   }
    finally{pending=false;$('ask').disabled=false}
  };
  $('use').onclick=()=>{$('general').click();$('equation').value=context;$('inspect').click()};
