@@ -19,7 +19,7 @@ def render_page(lang,base,verification='',public=True):
     # Replace only the fixed text in the template, not equations or user input.
     pattern=re.compile('|'.join(re.escape(x) for x in sorted(tr,key=len,reverse=True)))
     html=pattern.sub(lambda m:escape(tr[m[0]],quote=True),html)
-    html=html.replace('<span>10.0</span>','<span>11.1.1</span>').replace('Local AI','Public data lookup' if public else 'Local AI')
+    html=html.replace('<span>10.0</span>','<span>11.1.2</span>').replace('Local AI','Public data lookup' if public else 'Local AI')
     tags=''
     if base:
         tags+=f'<link rel="canonical" href="{escape(base+LANGS[lang][1],quote=True)}">'

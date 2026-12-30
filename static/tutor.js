@@ -73,11 +73,12 @@
      if(r.answer){line('p',r.answer);line('small',t('AI 설명과 생성물은 추정입니다.'))}
      $('photo').value='';
    }catch(e){
-     const id=/^(?:(?:CF|LOCAL)-[0-9-]+|TIMEOUT|NETWORK|FORMAT|provider|limit|image|vision|input)$/.test(e.message)?e.message:'WEB';
+     const id=/^(?:(?:CF|LOCAL)-[0-9-]+|TIMEOUT|NETWORK|TRUNCATED|EMPTY|FORMAT|provider|limit|image|vision|input)$/.test(e.message)?e.message:'WEB';
      const ko=id.endsWith('-5035')?'현재 모델은 무료 플랜에서 사용할 수 없습니다.':
        id.endsWith('-3036')?'Cloudflare 일일 무료 한도를 사용했습니다.':
        /^CF-(401|403)/.test(id)?'Cloudflare 인증 또는 권한을 확인하세요.':
        id==='limit'||id.startsWith('CF-429')?'요청 한도 초과':
+       id==="TRUNCATED"?"AI 답변이 길어서 잘렸습니다. 짧게 설명해 달라고 요청해 주세요.":id==="EMPTY"?"AI가 최종 답변을 보내지 않았습니다.":
        id==='FORMAT'?'AI 응답이 비어 있거나 형식이 올바르지 않습니다.':
        id==='TIMEOUT'?'AI 응답 시간이 초과되었습니다.':
        id==='image'||file&&id==='WEB'?'사진 크기와 형식을 확인하세요.':'AI 요청 실패';
